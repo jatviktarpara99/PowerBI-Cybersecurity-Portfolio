@@ -107,23 +107,9 @@ The `Start_Here` sheet contains basic guidance for the training dataset.
 2. Open the `.pbix` file in Microsoft Power BI Desktop.
 3. If Power BI cannot find the Excel source file, use **Transform data → Data source settings** to update the workbook path to the downloaded `.xlsx` file, then refresh the report.
 
-## Repository contents
-
-Add the following files as they become available:
-
-- Power BI `.pbix` report
-- `cybersecurity_powerbi_practice.xlsx` — synthetic practice dataset
-- `screenshots/` — exported dashboard screenshots (optional)
-
 ## Limitations
 
 - The data is synthetic and for learning/demo use only.
 - The dashboards are static practice reports; they are not connected to a live SIEM, vulnerability scanner, ticketing platform, or production environment.
 - Incident counts and response-time metrics should not be interpreted as real organisational performance.
 - CVSS scores and patch statuses in the practice workbook are illustrative and are not intended to represent a current vulnerability assessment.
-
-## Next steps
-
-- Complete the vulnerability-management dashboard.
-- Develop the risk-register dashboard using the `Risk_Register` worksheet.
-- Add screenshots and document additional DAX measures as the projects progress.
