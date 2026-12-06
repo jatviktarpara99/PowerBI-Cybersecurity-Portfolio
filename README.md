@@ -103,8 +103,8 @@ The `Start_Here` sheet contains basic guidance for the training dataset.
 
 ## How to open the report
 
-1. Download the `.pbix` report and the `cybersecurity_powerbi_practice.xlsx` workbook from this repository.
-2. Open the `.pbix` file in Microsoft Power BI Desktop.
+1. Download the `SOC_Security_Monitoring_Dashboard.pbix` report and the `cybersecurity_powerbi_practice.xlsx` workbook from this repository.
+2. Open the `SOC_Security_Monitoring_Dashboard.pbix` file in Microsoft Power BI Desktop.
 3. If Power BI cannot find the Excel source file, use **Transform data → Data source settings** to update the workbook path to the downloaded `.xlsx` file, then refresh the report.
 
 ## Limitations
