@@ -61,6 +61,8 @@ CALCULATE(
 Average Resolution Time =
 AVERAGE('SOCIncidentsTable'[TimeToResolveHours])
 ```
+<img width="1477" height="820" alt="image" src="https://github.com/user-attachments/assets/1c90c6db-20f6-4127-a787-0d15130b7808" />
+
 
 ## Project 2 — Vulnerability Management Dashboard
 
